@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Market Totem</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>🛒 Self-Market</h1>
+        <div id="carrinho-info">Carrinho (0 itens)</div>
+    </header>
+
+    <main>
+        <!-- 🏁 TELA INICIAL -->
+        <section id="tela-inicial" class="ativo">
+            <h2>Bem-vindo ao Self-Market</h2>
+            <p>Toque no botão abaixo para iniciar sua compra.</p>
+            <button id="btn-iniciar">Iniciar Compra</button>
+        </section>
+
+        <!-- 🛍️ VITRINE DE PRODUTOS -->
+        <section id="tela-vitrine" class="oculto">
+            <h2>Selecione seus produtos</h2>
+            <div id="vitrine-produtos" class="grade-produtos"></div>
+        </section>
+
+        <!-- 🛒 CARRINHO -->
+        <section id="carrinho-detalhes"></section>
+    </main>
+
+    <footer>
+        <p>© 2025 Self-Market - Sistema de Autoatendimento</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Controle da tela inicial → vitrine
+        document.getElementById('btn-iniciar').addEventListener('click', () => {
+            document.getElementById('tela-inicial').classList.add('oculto');
+            document.getElementById('tela-vitrine').classList.remove('oculto');
+        });
+    </script>
+</body>
+</html>

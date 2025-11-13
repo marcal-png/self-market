@@ -1,0 +1,299 @@
+/* ========================================
+   RESET E BASE GERAL
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6fb;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ========================================
+   CABEÇALHO
+   ======================================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007bff;
+    color: #fff;
+    padding: 20px 40px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#carrinho-info {
+    background-color: #ffffff;
+    color: #007bff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 2px solid #007bff;
+    transition: 0.2s;
+}
+
+#carrinho-info:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* ========================================
+   TELA INICIAL
+   ======================================== */
+#tela-inicial {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#tela-inicial h2 {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+#tela-inicial button {
+    background-color: #28a745;
+    color: #fff;
+    font-size: 1.3rem;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#tela-inicial button:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+/* ========================================
+   VITRINE DE PRODUTOS
+   ======================================== */
+#tela-vitrine {
+    text-align: center;
+    padding: 20px;
+}
+
+#tela-vitrine h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 1.8rem;
+}
+
+#vitrine-produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 10px;
+}
+
+.produto-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+}
+
+.produto-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.produto-card h3 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.produto-card .preco {
+    color: #28a745;
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.produto-card .estoque {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* ========================================
+   BOTÕES DE PRODUTO
+   ======================================== */
+.add-carrinho {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.add-carrinho:hover:not([disabled]) {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.add-carrinho[disabled] {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* ========================================
+   CARRINHO DE COMPRAS
+   ======================================== */
+#carrinho-detalhes {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+
+#carrinho-detalhes h2 {
+    color: #007bff;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#carrinho-detalhes table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+#carrinho-detalhes th, #carrinho-detalhes td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+#carrinho-detalhes th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+.controle-qtde {
+    background-color: #17a2b8;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.controle-qtde:hover {
+    background-color: #117a8b;
+}
+
+.carrinho-total {
+    text-align: right;
+    border-top: 2px dashed #ccc;
+    padding-top: 15px;
+}
+
+/* ========================================
+   CHECKOUT E RETIRADA
+   ======================================== */
+#checkout-area, #retirada-area {
+    background-color: #ffffff;
+    padding: 40px;
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+#checkout-area h2, #retirada-area h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+#qrcode-container {
+    margin: 25px auto;
+    padding: 10px;
+    border: 2px solid #007bff;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.btn-confirmacao {
+    background-color: #ffc107;
+    color: #333;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.btn-confirmacao:hover {
+    background-color: #e0a800;
+}
+
+.codigo-retirada {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #28a745;
+    padding: 20px;
+    border: 4px dashed #28a745;
+    margin: 30px 0;
+    border-radius: 8px;
+    background-color: #e2f0d9;
+}
+
+#btn-nova-compra {
+    background-color: #6c757d;
+    color: white;
+}
+
+/* ========================================
+   UTILITÁRIOS E ANIMAÇÃO
+   ======================================== */
+.oculto {
+    display: none !important;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+footer {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.9rem;
+}
